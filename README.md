@@ -25,7 +25,7 @@
 
 - 🌐 Portfolio: [amritdubey.netlify.app](https://amritdubey.netlify.app/)
 - 📧 Email: **amritrsss04@gmail.com**
-- 🧾 Resume: [Click to View](https://tinyurl.com/amritdubey)
+- 🧾 Resume: [Click to View](https://drive.google.com/file/d/1Q1-aFu38ea7N2x072bxJvhzhxqy9DKO0/view?usp=sharing)
 - 💼 LinkedIn: [linkedin.com/in/amrit04](https://linkedin.com/in/amrit04)
 
 ---
