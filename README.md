@@ -14,7 +14,7 @@
 ### 🌱 Currently Learning
 
 ```diff
-+ Node.js
++ Java
 + Docker
 + MongoDB
 ```
